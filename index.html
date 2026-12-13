@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#5b5bd6">
+<title>حضور و غیاب BBB</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand">
+      <div class="logo" data-ic="users"></div>
+      <div>
+        <h1>حضور و غیاب کلاس</h1>
+        <p id="classLabel"></p>
+      </div>
+    </div>
+    <div class="date-chip" data-ic="calendar"><span id="dateChip"></span></div>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="today" class="active">امروز</button>
+    <button data-tab="settings">تنظیمات</button>
+    <button data-tab="history">روزهای گذشته</button>
+  </nav>
+
+  <main>
+    <!-- ===== امروز ===== -->
+    <section id="tab-today" class="tab active">
+      <div id="dayBar"></div>
+      <div class="progress card">
+        <div class="progress-txt"><b id="progressTxt"></b><span class="muted">زنگ‌ها را تکمیل کنید، سپس گزارش نهایی بسازید.</span></div>
+        <div class="progress-bar"><i id="progressFill"></i></div>
+      </div>
+
+      <div class="grid" id="periods"></div>
+
+      <div class="final-cta">
+        <button id="buildFinal" class="btn primary big" data-ic="sparkles">ساخت گزارش نهایی روز</button>
+      </div>
+
+      <div class="card final" id="finalBox" hidden>
+        <div class="final-head">
+          <h2 class="ct" data-ic="file">گزارش نهایی روز</h2>
+          <span id="finalBadge" class="pill"></span>
+        </div>
+        <div id="finalWarn"></div>
+        <textarea id="finalText" class="input" spellcheck="false"></textarea>
+        <div class="final-actions">
+          <button class="btn primary" id="copyFinal" data-ic="copy">کپی کل گزارش</button>
+          <button class="btn ghost" id="dlTxt" data-ic="download">TXT</button>
+          <button class="btn ghost" id="dlPdf" data-ic="printer">PDF</button>
+          <button class="btn ghost" id="dlXlsx" data-ic="table">Excel</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== تنظیمات ===== -->
+    <section id="tab-settings" class="tab">
+      <div class="settings-grid">
+        <div class="card">
+          <h2 class="ct" data-ic="settings">اطلاعات کلاس</h2>
+          <label class="fld"><span>نام کلاس</span>
+            <input id="className" class="input" placeholder="مثلاً دهم الف"></label>
+          <label class="fld"><span>حداقل پیش‌فرض حضور (تعداد نمونه در هر زنگ)</span>
+            <input id="defaultMin" type="number" min="1" class="input"></label>
+          <p class="hint">مثلاً اگر ۴ باشد، دانش‌آموزی که در کمتر از ۴ فایل یک زنگ دیده شود، در گزارش غایب می‌آید. در هر زنگ جداگانه هم قابل تغییر است.</p>
+        </div>
+
+        <div class="card span2">
+          <div class="ct-row">
+            <h2 class="ct" data-ic="users">فهرست اصلی دانش‌آموزان <span class="badge" id="stCount">۰</span></h2>
+            <div class="row-actions">
+              <label class="btn sm ghost" data-ic="upload">ورود از فایل
+                <input type="file" id="rosterFile" accept=".txt,.csv,.xlsx,.xls" hidden></label>
+              <button class="btn sm ghost" id="exportRoster" data-ic="download">پشتیبان فهرست</button>
+            </div>
+          </div>
+          <form id="addForm" class="add-row">
+            <input id="addFirst" class="input" placeholder="نام">
+            <input id="addLast" class="input" placeholder="نام خانوادگی">
+            <button class="btn" data-ic="plus">افزودن</button>
+          </form>
+          <input id="stSearch" class="input search" placeholder="جست‌وجو در فهرست…">
+          <div id="stList" class="slist"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="ct" data-ic="download">فایل تنظیمات و پشتیبان</h2>
+          <div class="stack">
+            <div id="fileStatus"></div>
+            <button class="btn ghost" id="dlSettings" data-ic="download">دانلود settings.json</button>
+            <button class="btn ghost" id="exportJson" data-ic="download">خروجی کامل JSON (همراه روزها)</button>
+            <label class="btn ghost" data-ic="upload">ورود فایل JSON
+              <input type="file" id="importJson" accept=".json,application/json" hidden></label>
+            <div class="alias-box">
+              <span>تطبیق‌های دستی ذخیره‌شده: <b id="aliasCount">۰</b></span>
+              <button class="btn sm ghost" id="clearAliases">پاک کردن</button>
+            </div>
+            <button class="btn danger-ghost" id="resetAll" data-ic="trash">حذف همه اطلاعات</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== تاریخچه ===== -->
+    <section id="tab-history" class="tab">
+      <div id="historyList" class="hlist"></div>
+    </section>
+  </main>
+
+  <footer class="foot">تنظیمات در settings.json و داده‌های روزانه در همین مرورگر ذخیره می‌شود</footer>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box">
+    <button class="ibtn modal-x" id="modalX" data-ic="x"></button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<input type="file" id="replaceInput" accept=".txt,text/plain" hidden>
+<div id="toast"></div>
+<div id="printArea"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

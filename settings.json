@@ -1,0 +1,170 @@
+{
+  "app": "bbb-attendance",
+  "version": 1,
+  "updatedAt": 1797056740108,
+  "className": "دهم الف",
+  "defaultMin": 1,
+  "students": [
+    {
+      "id": "lchl567tlfn",
+      "first": "پرهام",
+      "last": "افضلی"
+    },
+    {
+      "id": "j3qj356tlfn",
+      "first": "آرتین",
+      "last": "بایبوردی"
+    },
+    {
+      "id": "tmbb2ldtlfn",
+      "first": "محمدرضی",
+      "last": "پالیزدار"
+    },
+    {
+      "id": "4p7dpwitlfn",
+      "first": "علیسا",
+      "last": "پورجوان"
+    },
+    {
+      "id": "iam6kr0tlfn",
+      "first": "حسین",
+      "last": "جنتی"
+    },
+    {
+      "id": "g46kjvqtlfn",
+      "first": "محمدصادق",
+      "last": "حجتی طالمی"
+    },
+    {
+      "id": "9lczpmgtlfn",
+      "first": "مسعود",
+      "last": "حیرت‌انگیز"
+    },
+    {
+      "id": "d24ku5ytlfn",
+      "first": "محمد",
+      "last": "صادق خسروآبادی"
+    },
+    {
+      "id": "nbp006ctlfn",
+      "first": "پرهام",
+      "last": "خلیلی"
+    },
+    {
+      "id": "g7cl64mtlfn",
+      "first": "سپهر",
+      "last": "رحیمی علائی"
+    },
+    {
+      "id": "solarg2tlfn",
+      "first": "مهراد",
+      "last": "رحیمی موسوی"
+    },
+    {
+      "id": "p5use8htlfn",
+      "first": "محمدصدرا",
+      "last": "رشیدی مهرآبادی"
+    },
+    {
+      "id": "v392x6ptlfn",
+      "first": "امیررضا",
+      "last": "رضائی"
+    },
+    {
+      "id": "06yqx4ctlfn",
+      "first": "محمدرضا",
+      "last": "روزگار"
+    },
+    {
+      "id": "pni86hutlfn",
+      "first": "کسری",
+      "last": "رهنما"
+    },
+    {
+      "id": "536jrqctlfn",
+      "first": "محسن",
+      "last": "سبزعلی"
+    },
+    {
+      "id": "mhnyge1tlfn",
+      "first": "سید",
+      "last": "محمد پرهام سید عاشور"
+    },
+    {
+      "id": "fs13kljtlfn",
+      "first": "پوریا",
+      "last": "صفدری"
+    },
+    {
+      "id": "3b6ujp1tlfn",
+      "first": "سید",
+      "last": "عرفان طباطبایی"
+    },
+    {
+      "id": "09e2enjtlfn",
+      "first": "آرمان",
+      "last": "فرمان"
+    },
+    {
+      "id": "asm9ra2tlfn",
+      "first": "امیرمهدی",
+      "last": "قربان‌خانی"
+    },
+    {
+      "id": "y2802s2tlfn",
+      "first": "علی‌اصغر",
+      "last": "کریمی"
+    },
+    {
+      "id": "4mb9nkutlfn",
+      "first": "علیرضا",
+      "last": "کمالی نجف‌آبادی"
+    },
+    {
+      "id": "2hbl9f0tlfn",
+      "first": "سیدمهیار",
+      "last": "میرمحمدی"
+    },
+    {
+      "id": "6dvl72utlfn",
+      "first": "سیدصدرا",
+      "last": "نادمی"
+    },
+    {
+      "id": "j74sibntlfn",
+      "first": "امیرعلی",
+      "last": "نصیری"
+    },
+    {
+      "id": "84qqnyetlfn",
+      "first": "امیرحسین",
+      "last": "نصیری"
+    },
+    {
+      "id": "vqv1o1wtlfn",
+      "first": "ارمیا",
+      "last": "نژادحدادی"
+    },
+    {
+      "id": "dpao4ittlfn",
+      "first": "پارسا",
+      "last": "نوروزی"
+    },
+    {
+      "id": "6teg7istlfn",
+      "first": "محمد",
+      "last": "یزدانی"
+    },
+    {
+      "id": "mszdl7mtlfn",
+      "first": "علی‌سینا",
+      "last": "یعقوبیان"
+    },
+    {
+      "id": "xtmoazztlfn",
+      "first": "محمدحسین",
+      "last": "یوسف‌زادگان"
+    }
+  ],
+  "aliases": {}
+}
